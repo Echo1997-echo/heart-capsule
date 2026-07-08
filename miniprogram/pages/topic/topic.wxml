@@ -1,0 +1,87 @@
+<view class="container">
+  <view class="topic-card card">
+    <view class="topic-header">
+      <view class="level-tag {{topicLevelClass}}">{{topicLevelText}}</view>
+      <text class="capsule-type">{{capsuleTypeText}}</text>
+    </view>
+    <text class="topic-content">{{capsule.topicContent}}</text>
+  </view>
+
+  <view class="status-card card" wx:if="{{capsule.capsuleType === 'delayed' && capsule.status !== 'unlocked'}}">
+    <text class="status-icon">⏰</text>
+    <view class="status-info">
+      <text class="status-title">延时胶囊</text>
+      <text class="status-desc" wx:if="{{!myAnswered || !partnerAnswered}}">双方都回答后开始倒计时</text>
+      <text class="status-desc" wx:elif="{{capsule.unlockAt}}">解锁时间：{{unlockTimeText}}</text>
+    </view>
+  </view>
+
+  <view class="answer-section">
+    <text class="section-title">我的回答</text>
+    <view class="answer-card card">
+      <textarea 
+        class="answer-textarea" 
+        placeholder="说出你真实的想法吧..."
+        value="{{myAnswer}}"
+        bindinput="onInputAnswer"
+        maxlength="1000"
+        auto-height
+        disabled="{{myAnswered}}"
+      />
+      <view class="answer-footer">
+        <text class="word-count">{{answerLength}}/1000</text>
+        <button 
+          class="btn-primary submit-btn" 
+          bindtap="onSubmit"
+          disabled="{{myAnswered || !answerLength}}"
+        >
+          {{myAnswered ? '已回答' : '提交回答'}}
+        </button>
+      </view>
+    </view>
+  </view>
+
+  <view class="partner-section" wx:if="{{myAnswered}}">
+    <text class="section-title">
+      {{partnerInfo.nickName || 'TA'}}的回答
+      <text class="status-hint">
+        {{partnerAnswered ? '已回答' : '还未回答'}}
+      </text>
+    </text>
+    <view class="partner-answer-card card">
+      <block wx:if="{{canSeePartnerAnswer && partnerAnswered}}">
+        <text class="partner-answer-text">{{partnerAnswer}}</text>
+        <text class="answer-time">{{partnerAnswerTime}}</text>
+      </block>
+      <block wx:elif="{{!canSeePartnerAnswer && partnerAnswered}}">
+        <view class="locked-answer">
+          <text class="locked-icon">🔒</text>
+          <text class="locked-text">{{lockReason}}</text>
+        </view>
+      </block>
+      <block wx:else>
+        <view class="waiting-answer">
+          <text class="waiting-icon">💭</text>
+          <text class="waiting-text">TA还在思考中...</text>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <view class="emotion-section" wx:if="{{!myAnswered}}">
+    <text class="section-title">现在的心情</text>
+    <view class="emotion-selector">
+      <view 
+        class="emotion-pill {{selectedEmotion === item.key ? 'selected' : ''}}"
+        wx:for="{{emotions}}"
+        wx:key="key"
+        data-key="{{item.key}}"
+        bindtap="onSelectEmotion"
+        style="--emotion-color: {{item.color}}"
+      >
+        <text class="pill-emoji">{{item.emoji}}</text>
+        <text class="pill-name">{{item.name}}</text>
+      </view>
+    </view>
+  </view>
+</view>

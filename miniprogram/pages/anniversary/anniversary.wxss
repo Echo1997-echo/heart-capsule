@@ -1,0 +1,154 @@
+.nearest-card {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #FF6B9D 0%, #FF85B3 50%, #FFB6C1 100%);
+  color: #ffffff;
+  padding: 40rpx 32rpx;
+  margin-bottom: 32rpx;
+}
+
+.nearest-left {
+  margin-right: 24rpx;
+}
+
+.nearest-icon {
+  font-size: 64rpx;
+}
+
+.nearest-middle {
+  flex: 1;
+}
+
+.nearest-title {
+  display: block;
+  font-size: 34rpx;
+  font-weight: 600;
+  margin-bottom: 8rpx;
+}
+
+.nearest-date {
+  font-size: 26rpx;
+  opacity: 0.9;
+}
+
+.nearest-right {
+  text-align: right;
+}
+
+.days-count {
+  display: block;
+  font-size: 56rpx;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.days-label {
+  font-size: 24rpx;
+  opacity: 0.9;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+  padding: 0 8rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333333;
+}
+
+.add-btn {
+  background: #FFF5F7;
+  color: #FF6B9D;
+  font-size: 26rpx;
+  padding: 8rpx 24rpx;
+  border-radius: 30rpx;
+  min-height: auto;
+  line-height: 1.5;
+}
+
+.add-btn::after {
+  border: none;
+}
+
+.anniversary-list {
+  margin-bottom: 32rpx;
+}
+
+.anniversary-item {
+  display: flex;
+  align-items: center;
+  padding: 28rpx;
+  margin-bottom: 16rpx;
+}
+
+.item-left {
+  margin-right: 20rpx;
+}
+
+.item-icon {
+  font-size: 40rpx;
+}
+
+.item-middle {
+  flex: 1;
+  min-width: 0;
+}
+
+.item-title {
+  display: block;
+  font-size: 30rpx;
+  color: #333333;
+  margin-bottom: 6rpx;
+}
+
+.item-date {
+  font-size: 24rpx;
+  color: #CCCCCC;
+}
+
+.item-right {
+  margin-left: 16rpx;
+}
+
+.item-days {
+  font-size: 28rpx;
+  color: #999999;
+  font-weight: 500;
+}
+
+.item-days.near {
+  color: #FF6B9D;
+}
+
+.empty-desc {
+  font-size: 24rpx;
+  color: #CCCCCC;
+  margin-top: 8rpx;
+}
+
+.tips-section {
+  background: #FFF9FB;
+  border-radius: 20rpx;
+  padding: 24rpx 28rpx;
+  margin-top: 24rpx;
+}
+
+.tips-title {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 500;
+  color: #FF6B9D;
+  margin-bottom: 16rpx;
+}
+
+.tips-item {
+  display: block;
+  font-size: 24rpx;
+  color: #999999;
+  line-height: 2;
+}

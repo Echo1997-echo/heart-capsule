@@ -1,0 +1,70 @@
+<view class="container">
+  <view class="nearest-card card" wx:if="{{nearestAnniversary}}">
+    <view class="nearest-left">
+      <text class="nearest-icon">🎉</text>
+    </view>
+    <view class="nearest-middle">
+      <text class="nearest-title">{{nearestAnniversary.title}}</text>
+      <text class="nearest-date">{{nearestAnniversary.date}}</text>
+    </view>
+    <view class="nearest-right">
+      <text class="days-count">{{nearestAnniversary.daysUntil}}</text>
+      <text class="days-label">天后</text>
+    </view>
+  </view>
+
+  <view class="section-header">
+    <text class="section-title">我的纪念日</text>
+    <button class="add-btn" bindtap="showAddModal" wx:if="{{userInfo.partnerId}}">
+      <text>+ 添加</text>
+    </button>
+  </view>
+
+  <view class="anniversary-list" wx:if="{{list.length > 0}}">
+    <view 
+      class="anniversary-item card"
+      wx:for="{{list}}"
+      wx:key="_id"
+      data-id="{{item._id}}"
+      bindlongpress="onLongPress"
+    >
+      <view class="item-left">
+        <text class="item-icon">{{getTypeIcon(item.type)}}</text>
+      </view>
+      <view class="item-middle">
+        <text class="item-title">{{item.title}}</text>
+        <text class="item-date">{{item.date}}</text>
+      </view>
+      <view class="item-right">
+        <text class="item-days {{item.daysUntil <= 7 ? 'near' : ''}}">{{item.daysUntil}}天</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="empty-state" wx:else>
+    <text class="empty-icon">🎂</text>
+    <text class="empty-text">还没有纪念日</text>
+    <text class="empty-desc">添加你们的重要日子吧~</text>
+    <button 
+      class="btn-primary mt-32" 
+      bindtap="showAddModal"
+      wx:if="{{userInfo.partnerId}}"
+    >
+      添加纪念日
+    </button>
+    <button 
+      class="btn-primary mt-32" 
+      bindtap="goToBind"
+      wx:else
+    >
+      先绑定伴侣
+    </button>
+  </view>
+
+  <view class="tips-section">
+    <text class="tips-title">💡 小提示</text>
+    <text class="tips-item">• 长按纪念日可以删除</text>
+    <text class="tips-item">• 纪念日每年都会重复提醒</text>
+    <text class="tips-item">• 临近纪念日会有专属话题哦</text>
+  </view>
+</view>

@@ -1,0 +1,79 @@
+.capsule-card {
+  display: flex;
+  align-items: stretch;
+  background: #ffffff;
+  border-radius: 20rpx;
+  padding: 24rpx;
+  margin-bottom: 16rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.04);
+}
+
+.card-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70rpx;
+  margin-right: 16rpx;
+}
+
+.card-icon {
+  font-size: 40rpx;
+}
+
+.card-middle {
+  flex: 1;
+  min-width: 0;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10rpx;
+}
+
+.card-time {
+  font-size: 22rpx;
+  color: #CCCCCC;
+  margin-left: auto;
+}
+
+.card-topic {
+  display: block;
+  font-size: 28rpx;
+  color: #333333;
+  margin-bottom: 10rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-bottom {
+  display: flex;
+  align-items: center;
+}
+
+.status-text {
+  font-size: 22rpx;
+  margin-right: 12rpx;
+}
+
+.capsule-card.waiting .status-text { color: #FF9800; }
+.capsule-card.answered .status-text { color: #2196F3; }
+.capsule-card.unlocked .status-text { color: #4CAF50; }
+
+.type-text {
+  font-size: 20rpx;
+  color: #CCCCCC;
+  margin-left: auto;
+}
+
+.card-right {
+  display: flex;
+  align-items: center;
+  padding-left: 12rpx;
+}
+
+.arrow {
+  color: #CCCCCC;
+  font-size: 26rpx;
+}

@@ -1,0 +1,91 @@
+<view class="container">
+  <view class="topic-card card">
+    <view class="topic-header">
+      <view class="level-tag level-{{capsule.topicLevel}}">{{levelText}}</view>
+      <text class="capsule-type">{{capsuleTypeText}}</text>
+    </view>
+    <text class="topic-content">{{capsule.topicContent}}</text>
+    <text class="create-time">创建于 {{createTimeText}}</text>
+  </view>
+
+  <view class="status-banner" wx:if="{{capsule.status === 'unlocked'}}">
+    <text class="banner-icon">💝</text>
+    <text class="banner-text">胶囊已解锁，来看看彼此的心声吧</text>
+  </view>
+
+  <view class="status-banner pending" wx:elif="{{capsule.status === 'waiting' || capsule.status === 'answered'}}">
+    <text class="banner-icon">⏰</text>
+    <text class="banner-text">{{statusBannerText}}</text>
+  </view>
+
+  <view class="answer-section">
+    <view class="answer-block">
+      <view class="answer-header">
+        <text class="answer-label">我的回答</text>
+        <text class="answer-emotion" wx:if="{{myAnswer.emotion}}">{{getEmotionEmoji(myAnswer.emotion)}}</text>
+      </view>
+      <view class="answer-card card">
+        <text class="answer-text" wx:if="{{myAnswer.answer}}">{{myAnswer.answer}}</text>
+        <text class="no-answer" wx:else>还没有回答</text>
+        <text class="answer-time" wx:if="{{myAnswer.answeredAt}}">{{myAnswerTimeText}}</text>
+      </view>
+    </view>
+
+    <view class="answer-block">
+      <view class="answer-header">
+        <text class="answer-label">{{partnerInfo.nickName || 'TA'}}的回答</text>
+        <text class="answer-emotion" wx:if="{{partnerAnswer.emotion && canSeePartnerAnswer}}">{{getEmotionEmoji(partnerAnswer.emotion)}}</text>
+      </view>
+      <view class="answer-card card">
+        <block wx:if="{{canSeePartnerAnswer && partnerAnswer.answer}}">
+          <text class="answer-text">{{partnerAnswer.answer}}</text>
+          <text class="answer-time">{{partnerAnswerTimeText}}</text>
+        </block>
+        <block wx:elif="{{!canSeePartnerAnswer && partnerAnswer.answer}}">
+          <view class="locked-content">
+            <text class="locked-icon">🔒</text>
+            <text class="locked-text">{{lockReason}}</text>
+            <button 
+              class="btn-primary unlock-btn" 
+              wx:if="{{canUnlock}}"
+              bindtap="onUnlock"
+            >
+              解锁胶囊
+            </button>
+          </view>
+        </block>
+        <block wx:else>
+          <text class="no-answer">TA还没有回答</text>
+        </block>
+      </view>
+    </view>
+  </view>
+
+  <view class="action-section" wx:if="{{!myAnswer.answer}}">
+    <button class="btn-primary" bindtap="goToAnswer">去回答</button>
+  </view>
+
+  <view class="countdown-section" wx:if="{{capsule.capsuleType === 'delayed' && !canSeePartnerAnswer && partnerAnswer.answer}}">
+    <view class="countdown-card card">
+      <text class="countdown-title">距离解锁还有</text>
+      <view class="countdown-time">
+        <view class="time-item">
+          <text class="time-num">{{countdown.days}}</text>
+          <text class="time-unit">天</text>
+        </view>
+        <view class="time-item">
+          <text class="time-num">{{countdown.hours}}</text>
+          <text class="time-unit">时</text>
+        </view>
+        <view class="time-item">
+          <text class="time-num">{{countdown.minutes}}</text>
+          <text class="time-unit">分</text>
+        </view>
+        <view class="time-item">
+          <text class="time-num">{{countdown.seconds}}</text>
+          <text class="time-unit">秒</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,59 @@
+<view class="container">
+  <view class="bind-header">
+    <text class="bind-title">绑定伴侣</text>
+    <text class="bind-desc">和TA一起开始心灵对话</text>
+  </view>
+
+  <view class="bind-card card" wx:if="{{!userInfo.partnerId}}">
+    <view class="bind-section">
+      <text class="section-title">我是邀请者</text>
+      <text class="section-desc">生成邀请码，发给TA</text>
+      
+      <view class="invite-code-box" wx:if="{{inviteCode}}">
+        <text class="invite-code">{{inviteCode}}</text>
+        <button class="btn-secondary copy-btn" bindtap="copyCode">复制</button>
+      </view>
+      
+      <button class="btn-primary generate-btn" bindtap="generateCode" wx:if="{{!inviteCode}}">
+        生成邀请码
+      </button>
+    </view>
+
+    <view class="bind-divider">
+      <view class="divider-line"></view>
+      <text class="divider-text">或</text>
+      <view class="divider-line"></view>
+    </view>
+
+    <view class="bind-section">
+      <text class="section-title">我是被邀请者</text>
+      <text class="section-desc">输入TA给你的邀请码</text>
+      
+      <view class="input-row">
+        <input 
+          class="code-input" 
+          placeholder="请输入6位邀请码"
+          value="{{inputCode}}"
+          bindinput="onInputCode"
+          maxlength="6"
+          placeholder-style="color: #CCCCCC"
+        />
+        <button class="btn-primary bind-btn" bindtap="bindPartner">绑定</button>
+      </view>
+    </view>
+  </view>
+
+  <view class="bound-card card" wx:else>
+    <text class="bound-icon">💕</text>
+    <text class="bound-title">已绑定伴侣</text>
+    <text class="bound-name">{{partnerInfo.nickName || 'TA'}}</text>
+    <text class="bound-desc">你们已经是灵魂伴侣啦</text>
+  </view>
+
+  <view class="tips-section">
+    <text class="tips-title">温馨提示</text>
+    <text class="tips-item">• 邀请码24小时内有效</text>
+    <text class="tips-item">• 每人只能绑定一位伴侣</text>
+    <text class="tips-item">• 绑定后你们的对话只有彼此能看到</text>
+  </view>
+</view>

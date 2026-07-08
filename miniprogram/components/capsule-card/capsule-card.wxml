@@ -1,0 +1,19 @@
+<view class="capsule-card {{status}}" bindtap="onTap">
+  <view class="card-left">
+    <text class="card-icon">{{statusIcon}}</text>
+  </view>
+  <view class="card-middle">
+    <view class="card-top">
+      <view class="level-tag level-{{level}}">{{levelText}}</view>
+      <text class="card-time">{{timeText}}</text>
+    </view>
+    <text class="card-topic">{{topic}}</text>
+    <view class="card-bottom">
+      <text class="status-text">{{statusText}}</text>
+      <text class="type-text">{{typeText}}</text>
+    </view>
+  </view>
+  <view class="card-right">
+    <text class="arrow">→</text>
+  </view>
+</view>

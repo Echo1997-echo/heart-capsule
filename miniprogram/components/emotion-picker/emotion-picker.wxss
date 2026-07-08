@@ -1,0 +1,36 @@
+.emotion-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+
+.emotion-item {
+  flex: 1;
+  min-width: calc(33.33% - 16rpx);
+  max-width: calc(33.33% - 16rpx);
+  background: #ffffff;
+  border-radius: 16rpx;
+  padding: 24rpx 12rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+  border: 4rpx solid transparent;
+}
+
+.emotion-item.selected {
+  border-color: var(--emotion-color);
+  transform: translateY(-2rpx);
+  box-shadow: 0 6rpx 20rpx rgba(0, 0, 0, 0.08);
+}
+
+.emotion-emoji {
+  font-size: 48rpx;
+  margin-bottom: 8rpx;
+}
+
+.emotion-name {
+  font-size: 24rpx;
+  color: #333333;
+}

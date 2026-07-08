@@ -1,0 +1,282 @@
+[
+  {
+    "id": "t001",
+    "content": "今天最让你开心的一件事是什么？",
+    "level": 1,
+    "tags": ["开心", "日常"],
+    "type": "daily"
+  },
+  {
+    "id": "t002",
+    "content": "最近有什么事让你感到烦躁或压力？",
+    "level": 1,
+    "tags": ["烦躁", "倾诉"],
+    "type": "daily"
+  },
+  {
+    "id": "t003",
+    "content": "今天有什么让你期待的事情吗？",
+    "level": 1,
+    "tags": ["期待", "日常"],
+    "type": "daily"
+  },
+  {
+    "id": "t004",
+    "content": "今天最想吐槽的一件事是什么？",
+    "level": 1,
+    "tags": ["烦躁", "日常"],
+    "type": "daily"
+  },
+  {
+    "id": "t005",
+    "content": "最近有什么小确幸让你觉得生活很美好？",
+    "level": 1,
+    "tags": ["开心", "日常"],
+    "type": "daily"
+  },
+  {
+    "id": "t006",
+    "content": "今天有没有想念我呀？什么时候最想？",
+    "level": 1,
+    "tags": ["想念", "甜蜜"],
+    "type": "daily"
+  },
+  {
+    "id": "t007",
+    "content": "最近有没有什么让你迷茫或困惑的事？",
+    "level": 1,
+    "tags": ["迷茫", "倾诉"],
+    "type": "daily"
+  },
+  {
+    "id": "t008",
+    "content": "今天最让你感动的瞬间是什么？",
+    "level": 1,
+    "tags": ["开心", "日常"],
+    "type": "daily"
+  },
+  {
+    "id": "t009",
+    "content": "最近最想做但一直没做的事是什么？",
+    "level": 1,
+    "tags": ["期待", "迷茫"],
+    "type": "daily"
+  },
+  {
+    "id": "t010",
+    "content": "今天最让你放松的时刻是什么时候？",
+    "level": 1,
+    "tags": ["平静", "日常"],
+    "type": "daily"
+  },
+  {
+    "id": "t011",
+    "content": "童年最让你难忘的画面是什么？",
+    "level": 2,
+    "tags": ["回忆", "童年"],
+    "type": "memory"
+  },
+  {
+    "id": "t012",
+    "content": "上学时期印象最深的一件事是什么？",
+    "level": 2,
+    "tags": ["回忆", "校园"],
+    "type": "memory"
+  },
+  {
+    "id": "t013",
+    "content": "你最想回到人生的哪个阶段？为什么？",
+    "level": 2,
+    "tags": ["回忆", "探索"],
+    "type": "memory"
+  },
+  {
+    "id": "t014",
+    "content": "小时候的梦想是什么？现在还想实现吗？",
+    "level": 2,
+    "tags": ["回忆", "梦想"],
+    "type": "memory"
+  },
+  {
+    "id": "t015",
+    "content": "第一次心动是什么时候？是什么感觉？",
+    "level": 2,
+    "tags": ["回忆", "甜蜜"],
+    "type": "memory"
+  },
+  {
+    "id": "t016",
+    "content": "你最感激的一个人是谁？为什么？",
+    "level": 2,
+    "tags": ["回忆", "感恩"],
+    "type": "memory"
+  },
+  {
+    "id": "t017",
+    "content": "你做过最勇敢的一件事是什么？",
+    "level": 2,
+    "tags": ["回忆", "成长"],
+    "type": "memory"
+  },
+  {
+    "id": "t018",
+    "content": "有没有一件事你至今都觉得很遗憾？",
+    "level": 2,
+    "tags": ["回忆", "倾诉"],
+    "type": "memory"
+  },
+  {
+    "id": "t019",
+    "content": "你觉得什么是真正的自由？",
+    "level": 3,
+    "tags": ["迷茫", "探索"],
+    "type": "deep"
+  },
+  {
+    "id": "t020",
+    "content": "如果明天就是世界末日，你今天会做什么？",
+    "level": 3,
+    "tags": ["迷茫", "探索"],
+    "type": "deep"
+  },
+  {
+    "id": "t021",
+    "content": "你觉得人生的意义是什么？",
+    "level": 3,
+    "tags": ["迷茫", "深度"],
+    "type": "deep"
+  },
+  {
+    "id": "t022",
+    "content": "如果能改变一件社会现状，你会选择改变什么？",
+    "level": 3,
+    "tags": ["迷茫", "深度"],
+    "type": "deep"
+  },
+  {
+    "id": "t023",
+    "content": "你理想中的生活是什么样子的？",
+    "level": 3,
+    "tags": ["期待", "探索"],
+    "type": "deep"
+  },
+  {
+    "id": "t024",
+    "content": "你觉得成功的定义是什么？",
+    "level": 3,
+    "tags": ["迷茫", "深度"],
+    "type": "deep"
+  },
+  {
+    "id": "t025",
+    "content": "如果可以拥有一种超能力，你想要什么？",
+    "level": 3,
+    "tags": ["期待", "探索"],
+    "type": "deep"
+  },
+  {
+    "id": "t026",
+    "content": "你觉得我们之间最大的默契是什么？",
+    "level": 4,
+    "tags": ["甜蜜", "关系"],
+    "type": "relationship"
+  },
+  {
+    "id": "t027",
+    "content": "你最喜欢我身上的哪个特质？",
+    "level": 4,
+    "tags": ["甜蜜", "关系"],
+    "type": "relationship"
+  },
+  {
+    "id": "t028",
+    "content": "你觉得我们的关系中，最需要改进的是什么？",
+    "level": 4,
+    "tags": ["关系", "深度"],
+    "type": "relationship"
+  },
+  {
+    "id": "t029",
+    "content": "如果让你用三个词形容我们的关系，你会选哪三个？",
+    "level": 4,
+    "tags": ["甜蜜", "关系"],
+    "type": "relationship"
+  },
+  {
+    "id": "t030",
+    "content": "你最想和我一起完成的一件事是什么？",
+    "level": 4,
+    "tags": ["期待", "甜蜜"],
+    "type": "relationship"
+  },
+  {
+    "id": "t031",
+    "content": "你觉得我最近有什么变化吗？",
+    "level": 4,
+    "tags": ["关系", "探索"],
+    "type": "relationship"
+  },
+  {
+    "id": "t032",
+    "content": "和我在一起后，你有什么改变吗？",
+    "level": 4,
+    "tags": ["甜蜜", "关系"],
+    "type": "relationship"
+  },
+  {
+    "id": "t033",
+    "content": "你理想中我们的未来是什么样子的？",
+    "level": 4,
+    "tags": ["期待", "甜蜜"],
+    "type": "relationship"
+  },
+  {
+    "id": "t034",
+    "content": "最想和我一起去的三个地方是哪里？",
+    "level": 3,
+    "tags": ["期待", "甜蜜"],
+    "type": "deep"
+  },
+  {
+    "id": "t035",
+    "content": "你觉得两个人在一起最重要的是什么？",
+    "level": 3,
+    "tags": ["关系", "深度"],
+    "type": "deep"
+  },
+  {
+    "id": "t036",
+    "content": "有没有什么事情你一直想告诉我但没说出口？",
+    "level": 4,
+    "tags": ["倾诉", "关系"],
+    "type": "relationship"
+  },
+  {
+    "id": "t037",
+    "content": "你觉得我最需要什么？",
+    "level": 4,
+    "tags": ["关系", "探索"],
+    "type": "relationship"
+  },
+  {
+    "id": "t038",
+    "content": "最近一次感到很幸福是什么时候？",
+    "level": 1,
+    "tags": ["开心", "甜蜜"],
+    "type": "daily"
+  },
+  {
+    "id": "t039",
+    "content": "如果给我们的关系打个分，你会打几分？为什么？",
+    "level": 4,
+    "tags": ["关系", "深度"],
+    "type": "relationship"
+  },
+  {
+    "id": "t040",
+    "content": "你最欣赏自己的哪个方面？",
+    "level": 2,
+    "tags": ["探索", "自我"],
+    "type": "memory"
+  }
+]

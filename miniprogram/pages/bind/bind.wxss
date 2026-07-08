@@ -1,0 +1,155 @@
+.bind-header {
+  text-align: center;
+  padding: 60rpx 0 40rpx;
+}
+
+.bind-title {
+  display: block;
+  font-size: 44rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 16rpx;
+}
+
+.bind-desc {
+  font-size: 28rpx;
+  color: #999999;
+}
+
+.bind-card {
+  padding: 40rpx 32rpx;
+}
+
+.bind-section {
+  margin-bottom: 40rpx;
+}
+
+.section-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 8rpx;
+}
+
+.section-desc {
+  display: block;
+  font-size: 26rpx;
+  color: #999999;
+  margin-bottom: 24rpx;
+}
+
+.invite-code-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #FFF5F7;
+  border-radius: 16rpx;
+  padding: 24rpx 28rpx;
+}
+
+.invite-code {
+  font-size: 48rpx;
+  font-weight: 600;
+  color: #FF6B9D;
+  letter-spacing: 8rpx;
+}
+
+.copy-btn {
+  padding: 12rpx 32rpx;
+  font-size: 26rpx;
+  min-height: auto;
+  line-height: 1.5;
+}
+
+.generate-btn {
+  width: 100%;
+}
+
+.bind-divider {
+  display: flex;
+  align-items: center;
+  margin: 0 0 40rpx;
+}
+
+.divider-line {
+  flex: 1;
+  height: 2rpx;
+  background: #EEEEEE;
+}
+
+.divider-text {
+  padding: 0 24rpx;
+  font-size: 26rpx;
+  color: #CCCCCC;
+}
+
+.input-row {
+  display: flex;
+  gap: 20rpx;
+}
+
+.code-input {
+  flex: 1;
+  height: 88rpx;
+  background: #F8F8F8;
+  border-radius: 16rpx;
+  padding: 0 24rpx;
+  font-size: 32rpx;
+  text-align: center;
+  letter-spacing: 4rpx;
+}
+
+.bind-btn {
+  min-width: 160rpx;
+}
+
+.bound-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60rpx 32rpx;
+}
+
+.bound-icon {
+  font-size: 100rpx;
+  margin-bottom: 24rpx;
+}
+
+.bound-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 12rpx;
+}
+
+.bound-name {
+  font-size: 32rpx;
+  color: #FF6B9D;
+  margin-bottom: 16rpx;
+}
+
+.bound-desc {
+  font-size: 26rpx;
+  color: #999999;
+}
+
+.tips-section {
+  margin-top: 40rpx;
+  padding: 0 8rpx;
+}
+
+.tips-title {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 500;
+  color: #666666;
+  margin-bottom: 16rpx;
+}
+
+.tips-item {
+  display: block;
+  font-size: 24rpx;
+  color: #999999;
+  line-height: 2;
+}

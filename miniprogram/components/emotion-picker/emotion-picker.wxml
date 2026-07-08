@@ -1,0 +1,15 @@
+<view class="emotion-picker">
+  <view class="emotion-grid">
+    <view 
+      class="emotion-item {{selected === item.key ? 'selected' : ''}}"
+      wx:for="{{emotions}}" 
+      wx:key="key"
+      data-key="{{item.key}}"
+      bindtap="onSelect"
+      style="--emotion-color: {{item.color}}"
+    >
+      <text class="emotion-emoji">{{item.emoji}}</text>
+      <text class="emotion-name">{{item.name}}</text>
+    </view>
+  </view>
+</view>

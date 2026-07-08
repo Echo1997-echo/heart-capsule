@@ -1,0 +1,67 @@
+<view class="container">
+  <view class="tabs">
+    <view 
+      class="tab-item {{activeTab === 'all' ? 'active' : ''}}"
+      data-tab="all"
+      bindtap="switchTab"
+    >
+      <text>全部</text>
+    </view>
+    <view 
+      class="tab-item {{activeTab === 'waiting' ? 'active' : ''}}"
+      data-tab="waiting"
+      bindtap="switchTab"
+    >
+      <text>待回答</text>
+      <text class="badge" wx:if="{{waitingCount > 0}}">{{waitingCount}}</text>
+    </view>
+    <view 
+      class="tab-item {{activeTab === 'unlocked' ? 'active' : ''}}"
+      data-tab="unlocked"
+      bindtap="switchTab"
+    >
+      <text>已解锁</text>
+    </view>
+  </view>
+
+  <view class="capsule-list" wx:if="{{list.length > 0}}">
+    <view 
+      class="capsule-item card"
+      wx:for="{{list}}"
+      wx:key="_id"
+      data-id="{{item._id}}"
+      bindtap="goToDetail"
+    >
+      <view class="capsule-left">
+        <text class="capsule-icon">
+          {{item.status === 'unlocked' ? '💝' : (item.status === 'waiting' ? '📦' : '⏰')}}
+        </text>
+      </view>
+      <view class="capsule-middle">
+        <view class="capsule-top">
+          <view class="level-tag level-{{item.topicLevel}}">{{item.levelText}}</view>
+          <text class="capsule-time">{{item.createdAtText}}</text>
+        </view>
+        <text class="capsule-topic">{{item.topicContent}}</text>
+        <view class="capsule-status">
+          <text class="status-text status-{{item.status}}">{{item.statusText}}</text>
+          <text class="capsule-type">{{item.capsuleTypeText}}</text>
+        </view>
+      </view>
+      <view class="capsule-right">
+        <text class="arrow">→</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="empty-state" wx:else>
+    <text class="empty-icon">📦</text>
+    <text class="empty-text">还没有胶囊哦</text>
+    <text class="empty-desc">去首页开始你们的第一次对话吧~</text>
+    <button class="btn-primary mt-32" bindtap="goToHome">去看看</button>
+  </view>
+
+  <view class="load-more" wx:if="{{hasMore}}">
+    <button class="btn-secondary" bindtap="loadMore">加载更多</button>
+  </view>
+</view>

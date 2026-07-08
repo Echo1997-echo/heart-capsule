@@ -1,0 +1,72 @@
+<view class="container">
+  <view class="greeting-card card">
+    <view class="greeting-text">
+      <text class="greeting-title">{{greetingText}}</text>
+      <text class="greeting-subtitle" wx:if="{{partnerInfo}}">和 {{partnerInfo.nickName || 'TA'}} 一起聊聊吧</text>
+      <text class="greeting-subtitle" wx:else>先去绑定你的TA吧~</text>
+    </view>
+    <view class="greeting-icon">💝</view>
+  </view>
+
+  <view class="section">
+    <text class="section-title">今天的心情是？</text>
+    <view class="emotion-grid">
+      <view 
+        class="emotion-item {{selectedEmotion === item.key ? 'selected' : ''}}"
+        wx:for="{{emotions}}" 
+        wx:key="key"
+        data-key="{{item.key}}"
+        bindtap="onSelectEmotion"
+        style="--emotion-color: {{item.color}}"
+      >
+        <text class="emotion-emoji">{{item.emoji}}</text>
+        <text class="emotion-name">{{item.name}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="section" wx:if="{{selectedEmotion}}">
+    <text class="section-title">为你准备的话题</text>
+    <view class="topic-card card" wx:if="{{currentTopic}}">
+      <view class="topic-header">
+        <view class="level-tag {{topicLevelClass}}">{{topicLevelText}}</view>
+        <text class="topic-type">{{topicTypeText}}</text>
+      </view>
+      <text class="topic-content">{{currentTopic.content || currentTopic}}</text>
+      <view class="topic-actions">
+        <button class="btn-secondary" bindtap="onRefreshTopic">换一个</button>
+        <button class="btn-primary" bindtap="onStartCapsule">
+          <text>开始对话</text>
+        </button>
+      </view>
+    </view>
+    <view class="loading-card card" wx:else>
+      <text class="loading-text">正在匹配话题...</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="quick-actions">
+      <view class="action-item card" bindtap="goToCapsule">
+        <text class="action-icon">📦</text>
+        <text class="action-text">我的胶囊</text>
+        <text class="action-count" wx:if="{{capsuleCount > 0}}">{{capsuleCount}}</text>
+      </view>
+      <view class="action-item card" bindtap="goToAnniversary">
+        <text class="action-icon">🎂</text>
+        <text class="action-text">纪念日</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="pending-section" wx:if="{{pendingCapsule}}">
+    <text class="section-title">等待回答</text>
+    <view class="pending-card card" bindtap="goToPendingCapsule">
+      <view class="pending-info">
+        <text class="pending-topic">{{pendingCapsule.topicContent}}</text>
+        <text class="pending-hint">{{pendingCapsule.user1Answer.answer ? 'TA还没回答' : '快去回答吧'}}</text>
+      </view>
+      <text class="pending-arrow">→</text>
+    </view>
+  </view>
+</view>
